@@ -8,7 +8,7 @@ cask "mdv" do
   homepage "https://github.com/chrissnell/mdv"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "mdv.app"
   binary "#{appdir}/mdv.app/Contents/Resources/bin/mdv"
