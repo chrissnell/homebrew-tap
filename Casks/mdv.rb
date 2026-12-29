@@ -1,6 +1,6 @@
 cask "mdv" do
-  version "0.1.0"
-  sha256 "e797a99781af1725bf9b69a94f5279f34c389b40783dffe6394d12f472c7c2c8"
+  version "0.1.1"
+  sha256 "dc28386b44e7e3fcebe2a19a9dd8b1c6dcb91a5a937c2bfd4264b8c4986c52c5"
 
   url "https://github.com/chrissnell/mdv/releases/download/v#{version}/mdv-#{version}.zip"
   name "mdv"
